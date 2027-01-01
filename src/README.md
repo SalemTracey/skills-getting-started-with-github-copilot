@@ -26,6 +26,15 @@ A super simple FastAPI application that allows students to view and sign up for 
    - API documentation: http://localhost:8000/docs
    - Alternative documentation: http://localhost:8000/redoc
 
+## Testing
+
+Install the project dependencies from the repository root, then run the backend tests:
+
+```
+pip install -r requirements.txt
+python -m pytest
+```
+
 ## API Endpoints
 
 | Method | Endpoint                                                          | Description                                                         |
